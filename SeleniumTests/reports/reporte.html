@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reporte de Pruebas Selenium</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    .summary { display: flex; gap: 16px; margin-bottom: 20px; }
+    .card { background: #fff; padding: 14px 20px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; font-size: 13px; }
+    th { background: #1e293b; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>Reporte de Ejecucion - Pruebas Automatizadas con Selenium</h1>
+  <div class="summary">
+    <div class="card"><strong>Total:</strong> 15</div>
+    <div class="card"><strong>Pasaron:</strong> 15</div>
+    <div class="card"><strong>Fallaron:</strong> 0</div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>HU</th>
+        <th>Tipo de prueba</th>
+        <th>Escenario</th>
+        <th>Estado</th>
+        <th>Detalle</th>
+        <th>Captura</th>
+        <th>Fecha/Hora</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td>HU-01</td>
+        <td>Camino feliz</td>
+        <td>Login con credenciales validas</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Sesion iniciada y redirigido a dashboard.html.</td>
+        <td><a href="../screenshots/01_HU-01_Caminofeliz.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:07 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-01</td>
+        <td>Prueba negativa</td>
+        <td>Login con campos vacios</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Bloqueado correctamente: &quot;Debe ingresar usuario y contrasena.&quot;</td>
+        <td><a href="../screenshots/02_HU-01_Pruebanegativa.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:08 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-01</td>
+        <td>Prueba de limites</td>
+        <td>Login con usuario en limite maximo (20 chars)</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Validado limite de 20 caracteres: &quot;Credenciales invalidas.&quot;</td>
+        <td><a href="../screenshots/03_HU-01_Pruebadelimites.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:09 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-02</td>
+        <td>Camino feliz</td>
+        <td>Crear componente valido (RTX 4060 Ti)</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Componente creado y listado correctamente.</td>
+        <td><a href="../screenshots/04_HU-02_Caminofeliz.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:09 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-02</td>
+        <td>Prueba negativa</td>
+        <td>Crear componente con nombre vacio</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Rechazado correctamente: &quot;Complete todos los campos obligatorios.&quot;</td>
+        <td><a href="../screenshots/05_HU-02_Pruebanegativa.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:10 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-02</td>
+        <td>Prueba de limites</td>
+        <td>Crear componente en limite superior (Stock 500, Precio 10000)</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Valores limite aceptados correctamente (Stock 500, Precio 10000.00).</td>
+        <td><a href="../screenshots/06_HU-02_Pruebadelimites.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:10 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-03</td>
+        <td>Camino feliz</td>
+        <td>Buscar componente existente por nombre</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Busqueda filtro correctamente 'Ryzen 7 5700X'.</td>
+        <td><a href="../screenshots/07_HU-03_Caminofeliz.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:11 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-03</td>
+        <td>Prueba negativa</td>
+        <td>Buscar registro inexistente</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Mostro estado vacio controlado: &quot;No hay registros para mostrar.&quot;</td>
+        <td><a href="../screenshots/08_HU-03_Pruebanegativa.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:12 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-03</td>
+        <td>Prueba de limites</td>
+        <td>Buscar con cadena de 40 caracteres</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Busqueda de 40 caracteres ejecutada sin errores.</td>
+        <td><a href="../screenshots/09_HU-03_Pruebadelimites.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:12 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-04</td>
+        <td>Camino feliz</td>
+        <td>Editar componente existente con datos validos</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Componente editado y actualizado a Stock 12.</td>
+        <td><a href="../screenshots/10_HU-04_Caminofeliz.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:13 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-04</td>
+        <td>Prueba negativa</td>
+        <td>Intentar actualizar con stock fuera de rango (0)</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Actualizacion rechazada correctamente: &quot;El stock debe estar entre 1 y 500.&quot;</td>
+        <td><a href="../screenshots/11_HU-04_Pruebanegativa.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:13 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-04</td>
+        <td>Prueba de limites</td>
+        <td>Actualizar nombre al limite minimo (2 caracteres)</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Nombre de 2 caracteres guardado correctamente.</td>
+        <td><a href="../screenshots/12_HU-04_Pruebadelimites.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:14 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-05</td>
+        <td>Camino feliz</td>
+        <td>Eliminar componente confirmando alerta</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Registro eliminado correctamente tras confirmar.</td>
+        <td><a href="../screenshots/13_HU-05_Caminofeliz.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:14 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-05</td>
+        <td>Prueba negativa</td>
+        <td>Cancelar eliminacion de un componente</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Eliminacion cancelada; el registro se mantuvo intacto.</td>
+        <td><a href="../screenshots/14_HU-05_Pruebanegativa.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:15 p. m.</td>
+      </tr>
+
+      <tr>
+        <td>HU-05</td>
+        <td>Prueba de limites</td>
+        <td>Eliminar ultimo registro y verificar estado vacio</td>
+        <td style="font-weight:bold;color:#15803d">PASSED</td>
+        <td>Ultimo registro eliminado y estado vacio mostrado: &quot;No hay registros para mostrar.&quot;</td>
+        <td><a href="../screenshots/15_HU-05_Pruebadelimites.png" target="_blank">Ver captura</a></td>
+        <td>2/12/2026, 8:16:15 p. m.</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
